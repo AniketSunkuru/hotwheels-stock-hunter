@@ -1,11 +1,15 @@
 {
-  "generation": 1,
+  "generation": 2,
   "schema_version": 1,
   "state": {
     "nissan-skyline-r34_751024": {
       "delivery": {},
       "stock_status": "out_of_stock"
+    },
+    "prod_5fe7f5a515b04345a3466e955cbf0617_760002": {
+      "delivery": {},
+      "stock_status": "out_of_stock"
     }
   },
-  "updated_at": "2026-12-29T11:39:47.411178+00:00"
+  "updated_at": "2026-12-29T12:58:57.767742+00:00"
 }
