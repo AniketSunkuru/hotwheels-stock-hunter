@@ -1,9 +1,27 @@
 schema_version: 1
-
 products:
-  - id: nissan-skyline-r34
-    title: Hot Wheels Nissan Skyline GT-R BNR34 Black
-    url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail
-    pincode: "751024"
-
+- id: nissan-skyline-r34
+  title: Hot Wheels Nissan Skyline GT-R BNR34 Black
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-nissan-skyline-gt-rbnr34-die-cast-car-from-hw-j-importss-series-199-250-black/25045161/product-detail
+  pincode: '751024'
+- id: prod_5fe7f5a515b04345a3466e955cbf0617
+  title: Hot Wheels BMW M4 GT3 Black
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-bmw-m4-gt3-die-cast-car-hw-starting-grid-73-250-black/25053204/product-detail
+  pincode: '760002'
+- id: prod_106a124a7f284af4af38d5289e96c386
+  title: Hot Wheels Porsche 911 GT3 RS Cyan
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-porsche-911-gt3-rs-die-cast-model-cyan/25045656/product-detail
+  pincode: '760002'
+- id: prod_680f5a5da9db4f698d3535496e42790f
+  title: Enzo ferrai
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-enzo-ferrari-die-cast-free-wheel-toy-car-red/24390953/product-detail
+  pincode: '760002'
+- id: prod_a66c5b98e88d433ea4df79b65de2a618
+  title: poesche 911 carrera
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-15-250-porsche-911-carrera-t-die-cast-free-wheel-toy-car-black/23345095/product-detail
+  pincode: '760002'
+- id: prod_0977bd773988432aba05dbb103ffe45c
+  title: 58th ani chase
+  url: https://www.firstcry.com/hot-wheels/hot-wheels-track-dwagon-die-cast-free-wheel-toy-car-blue-and-gold/24514778/product-detail
+  pincode: '760002'
 delay_between_requests: 3
